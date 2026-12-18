@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm @azadmsgithub 👋
 
-<!--
-**azadmsgithub/azadmsgithub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical software projects and enjoy turning ideas into useful applications.
 
-Here are some ideas to get you started:
+## What I'm working with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **C#** and **ASP.NET**
+- Application projects focused on employee shift management and product inventory
+- Learning, experimenting, and improving with each project
+
+## Featured projects
+
+- [Employee Shift Management System](https://github.com/azadmsgithub/EmployeeShiftManagementSystem)
+- [Product Inventory System](https://github.com/azadmsgithub/ProductInventorySystem)
+- [Portfolio](https://github.com/azadmsgithub/azadms)
+
+---
+
+Thanks for stopping by!
